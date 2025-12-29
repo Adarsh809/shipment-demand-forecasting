@@ -1026,48 +1026,6 @@ For questions or issues:
 
 ---
 
-## License & Credits
-
-This project uses:
-- **scikit-learn**: BSD License
-- **XGBoost**: Apache License 2.0
-- **pandas**: BSD License
-- **NumPy**: BSD License
-- **Matplotlib**: PSF License
-- **Seaborn**: BSD License
-
----
-
-## Learning Resources
-
-### Understanding the Code
-- **Pandas**: https://pandas.pydata.org/docs/
-- **XGBoost**: https://xgboost.readthedocs.io/
-- **Time Series**: https://otexts.com/fpp3/
-
-### Machine Learning Concepts
-- Feature Engineering
-- Cross-validation
-- Gradient Boosting
-- Time Series Forecasting
-- Recursive Prediction
-
----
-
-## Project Checklist
-
-Before deployment:
-- [ ] All 5 notebooks run without errors
-- [ ] Backtest MAE < 3.0 for most types
-- [ ] 2026 forecast looks reasonable
-- [ ] Prediction functions tested
-- [ ] Documentation complete
-- [ ] Stakeholders informed of limitations
-- [ ] Monitoring plan in place
-- [ ] Retraining schedule defined
-
----
-
 ## Conclusion
 
 This project provides a **complete, production-ready forecasting system** for logistics demand. It includes:
